@@ -1,0 +1,1 @@
+fn main() { let data: Vec<u8> = Vec::new(); println!("{}", crypto::sha256_hex(&data)); }
