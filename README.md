@@ -12,6 +12,7 @@ Ferra Crypto implements hashing, MACs, key derivation, AEAD ciphers, elliptic-cu
 - X25519, plus ECDH and ECDSA on P-256, P-384 and P-521.
 - RSA: key parsing (PKCS#1 / PKCS#8 / SubjectPublicKeyInfo), PKCS#1 v1.5 and PSS verification, PSS signing.
 - ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), and a hybrid X25519 + ML-KEM-768 combiner.
+- Argon2id password hashing / key derivation (RFC 9106) with Blake2b (RFC 7693), PHC format.
 - Hex, Base64 and PEM helpers; `random_bytes` from `/dev/urandom`.
 
 ## Install
